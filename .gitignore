@@ -1,0 +1,6 @@
+node_modules
+.env
+videos_bbb
+videos_convertidos
+mis-grabaciones.csv
+mis-grabaciones.json
